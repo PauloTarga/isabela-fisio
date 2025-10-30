@@ -1,0 +1,35 @@
+.header {
+    padding: 15px 0;
+    background-color: #612f74;
+    position: relative;
+    z-index: 1;
+}
+
+.header__logo {
+    width: 100%;
+}
+
+.header__menu {
+    width: 100%;
+    height: auto;
+    max-width: 290px;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav__item {
+    list-style: none;
+}
+
+.nav__btn {
+    color: #FFF;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.nav__btn:hover {
+    color: #f0c6db;
+}

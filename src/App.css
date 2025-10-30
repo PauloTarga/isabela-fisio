@@ -1,0 +1,31 @@
+:root {
+  background: #F7F9F8;
+}
+
+.index__about {
+  padding-top: 80px;
+  position: relative;
+}
+
+.index__about-decoration {
+  position: absolute;
+  left: 0;
+  top: -80px;
+}
+
+.index__about-content {
+  position: relative;
+}
+
+.index__about-title {
+  font-size: 62px;
+  line-height: 66px;
+  color: #9c44dc;
+  font-weight: bold;
+}
+
+.index__about-img {
+  width: 100%;
+  height: auto;
+}
+
