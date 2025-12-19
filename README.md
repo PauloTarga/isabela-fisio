@@ -1,16 +1,68 @@
-# React + Vite
+Este projeto é um site institucional de fisioterapia, desenvolvido para divulgar os serviços profissionais, informações de contato e especialidades da fisioterapeuta.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+O objetivo do site é oferecer uma presença online simples, moderna e acessível para pacientes e interessados nos tratamentos oferecidos.
 
-Currently, two official plugins are available:
+🚀 Tecnologias Utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React
 
-## React Compiler
+Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+JavaScript
 
-## Expanding the ESLint configuration
+HTML5
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+CSS3
+
+O projeto utiliza o template React + Vite, garantindo um desenvolvimento rápido, com Hot Module Replacement (HMR) e boa performance.
+
+📋 Funcionalidades
+
+Página institucional
+
+Apresentação dos serviços de fisioterapia
+
+Informações sobre a profissional
+
+Contato
+
+Layout responsivo (adaptado para celular, tablet e desktop)
+
+▶️ Como rodar o projeto localmente
+Pré-requisitos
+
+Node.js instalado
+
+Passos
+# Clone o repositório
+git clone https://github.com/seu-usuario/nome-do-repositorio.git
+
+# Entre na pasta do projeto
+cd nome-do-repositorio
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
+npm run dev
+
+
+Após isso, o projeto estará disponível em:
+
+http://localhost:5173
+
+📁 Estrutura do Projeto
+src/
+ ├─ assets/        # Imagens e arquivos estáticos
+ ├─ components/    # Componentes reutilizáveis
+ ├─ pages/         # Páginas do site
+ ├─ App.jsx
+ └─ main.jsx
+
+🎯 Objetivo do Projeto
+
+Este site foi desenvolvido para fins profissionais e institucionais, com foco em apresentar os serviços de fisioterapia de forma clara e acessível aos pacientes.
+
+👩‍⚕️ Sobre a Profissional
+
+Site desenvolvido para uma fisioterapeuta, com foco em atendimento humanizado e promoção da saúde e bem-estar.
